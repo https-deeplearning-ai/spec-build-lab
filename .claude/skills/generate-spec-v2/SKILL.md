@@ -114,9 +114,11 @@ Send the filled prompt exactly as it is; add nothing to it.
    git worktree add -b spec/<name>-v2-<YYYYMMDD> <tmp-dir> origin/main
    cp spec-v2-draft.md <tmp-dir>/courses/<name>/spec.md
    cp pattern.md <tmp-dir>/courses/<name>/pattern.md
+   cp pattern-proposed.md <tmp-dir>/courses/<name>/pattern-proposed.md   # when step 3a wrote one
    ```
 
-   - Commit both files and push.
+   - Commit the files and push. The proposal is kept beside the card so the
+     reasons for what was left off survive the owner's review.
    - Open the pull request with `gh pr create`. The body names the model, the
      card's confirmation date and the guide version.
    - Remove the worktree.
