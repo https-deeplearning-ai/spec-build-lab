@@ -19,6 +19,9 @@ courses/*/*
 !courses/*/materials/
 !courses/*/spec.*.md
 !courses/*/pattern.md
+# The generator's draft of that card, kept beside it so the reasons for what
+# was left off the card survive the owner's review:
+!courses/*/pattern-proposed.md
 
 # Personal scratch file — kept on disk, not version-controlled.
 notes.md
